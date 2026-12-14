@@ -147,7 +147,7 @@ $films = $stmt->fetchAll();
 
 <div class="container py-5">
 
-    <h2 class="fw-bold mb-4">Alla filmer 🎥</h2>
+   <h2 class="fw-bold mb-4">Mina filmer 🎬</h2>
 
     <?php if (!$films): ?>
         <div class="alert alert-info">
